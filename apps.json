@@ -1,32 +1,29 @@
 [
-  
     {
-        "name": "",
-        "publisher": "AccuWeather",
-        "version": "3.0.4.213",
-        "description": "AccuWeather, your replacement for MSN weather",
-        "downloadUrl": "https://archive.org/download/Win8AppxArchive/Original%20APPX/News/AccuWeather.AccuWeatherforWindows8_2015.1210.1504.0_neutral_~_8zz2pj9h1h1d8.zip/AccuWeather.AccuWeatherforWindows8_2015.1210.1504.0_neutral_~_8zz2pj9h1h1d8.appxbundle",
-        "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf9jQBtfZk2l2DkpgeINPi8aLToQ9DvII9-8gFn9Xyo9imugXxfRXzjLg1&s=10",
-        "featured": true,
-        "type": "App",
-        "category": "News + Weather",
+        "name": "Angry Birds",
+        "publisher": "",
+        "version": "",
+        "description": "",
+        "downloadUrl": "",
+        "iconUrl": "https://file.windowsviet.com/wp-content/uploads/2018/08/Angry-Birds.png.webp",
+        "featured": false,
+        "type": "",
+        "category": "",
         "screenshots": [
-            "https://www.ilovefreesoftware.com/?attachment_id=89234"
+            ""
         ],
         "accentColor": "#ac193d",
-        "wideLogoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSapJJqVo1O96GqoqEr1Z8I6_jxUk0xd8OXLn6j3rwuiQ&s=10",
-        "architecture": "x86",
         "packageFamilyName": "",
-        "size": "4.4 MB",
+        "size": "",
         "permissions": [
             "Access Your Internet Connection"
         ],
-        "publishedDate": "2012",
+        "publishedDate": "",
         "eula": "",
         "privacyPolicy": "",
         "supportedLanguages": [
             "English (United States)"
         ],
-        "copyright": "AccuWeather"
+        "copyright": ""
     }
 ]
